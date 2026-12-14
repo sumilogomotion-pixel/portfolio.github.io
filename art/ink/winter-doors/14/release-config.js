@@ -27,7 +27,7 @@ window.WINTER_DOORS={
       "saveBoard": 45,
       "endedBoard": 46,
       "startsAt": "2026-12-14T03:08:34Z",
-      "endpoint": "https://tmp0.cc/d/aCc4iFeQ81Gi"
+      "endpoint": "https://tmp0.cc/api/v1/signed/download/aCc4iFeQ81Gi?sig=SIlui_DcxjvUbf5aVXLd_UYf0j21cGyQoSI6ejAiEkM&exp=1797304163&nonce=yJP2-Fvzty0eXD69dYh7Pw"
     },
     "01": {
       "title": "Karakasa Kozō",
