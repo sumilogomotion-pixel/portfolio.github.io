@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TENTENDOU | Walk into the Ink Mist</title>
+<meta name="description" content="Hand-drawn Japanese ink illustrations by TENTENDOU: yōkai, book covers and interiors, tattoo designs, and original art."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#191919;line-break:strict;word-break:normal;overflow-wrap:break-word;background:#e8e6df;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background:radial-gradient(circle at 20% 30%,#fff8 0 1px,transparent 2px),radial-gradient(circle at 70% 60%,#0001 0 1px,transparent 2px);background-size:23px 29px,31px 37px;mix-blend-mode:multiply;z-index:50}
+#world{position:fixed;inset:0;z-index:0;overflow:hidden;background:linear-gradient(#e3e1da,#efede6 52%,#e6e3da)}
+.layer{position:absolute;left:-8%;width:116%;height:100%;bottom:0;object-fit:cover;object-position:center bottom;will-change:transform;pointer-events:none}
+#sun{position:absolute;right:9%;top:6%;width:150px;height:150px;border-radius:48% 52% 55% 45%/52% 47% 53% 48%;background:radial-gradient(circle,#f7f4ec 0 38%,#f7f4ec00 72%);opacity:.85;filter:blur(2px)}
+#thread{position:fixed;left:22px;top:0;width:3px;height:100%;background:repeating-linear-gradient(#222 0 14px,transparent 14px 22px);opacity:.55;z-index:40}
+#bug{position:fixed;left:13px;top:0;z-index:41;font-size:20px;transform:translateY(calc(var(--p,0)*92vh)) rotate(90deg)}
+main{position:relative;z-index:2}
+.nb{display:inline-block}p,li,figcaption{text-wrap:pretty}h2{text-wrap:balance}img{max-width:100%}
+section{min-height:100vh;display:flex;align-items:center;padding:12vh 7vw;position:relative}
+.sign{writing-mode:vertical-rl;font-size:clamp(54px,10vw,118px);letter-spacing:.18em;line-height:1;text-shadow:3px 3px 0 #fff}
+.lead{max-width:430px;font-size:clamp(18px,2.4vw,27px);line-height:2;margin-left:5vw}
+.walk{font-size:14px;letter-spacing:.35em;animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(8px)}}
+.work{width:min(620px,100%);background:#f7f5ee;padding:14px 14px 22px;box-shadow:0 24px 60px #0003;transform:rotate(var(--r,-1.5deg)) translateY(50px);opacity:0;transition:1s cubic-bezier(.2,.8,.2,1)}
+.work.on{opacity:1;transform:rotate(var(--r,-1.5deg)) translateY(0)}
+.work img{width:100%;height:auto;display:block;filter:contrast(1.03)}
+.work p{text-wrap:balance;font-size:clamp(18px,2.5vw,28px);line-height:1.7;margin:18px 6px 0}
+.right{justify-content:flex-end}.center{justify-content:center;text-align:center}
+.tape:before{content:"";position:absolute;top:-14px;left:42%;width:110px;height:28px;background:#d8d2bdcc;transform:rotate(-3deg)}
+.note{background:#171717;color:#f2efe6;width:min(680px,100%);padding:clamp(28px,6vw,64px);box-shadow:18px 18px 0 #0002;transform:rotate(-.6deg)}
+.note h2{font-weight:400;font-size:clamp(30px,5vw,52px);line-height:1.5}
+.note li{font-size:20px;line-height:2.1}a{color:inherit}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.links a{border:1px solid #f2efe6;padding:10px 16px;text-decoration:none;border-radius:999px}
+.links a:hover{background:#f2efe6;color:#171717}
+.small{font-size:14px;opacity:.75;line-height:1.9}
+.swipe-sec{flex-direction:column;align-items:stretch;justify-content:center}
+.swipe-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.swipe-head h2{font-weight:400;font-size:clamp(30px,5vw,52px);margin:0;line-height:1.4}
+.swipe-head p{margin:0;font-size:15px;letter-spacing:.25em}
+.swipe{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 4px 30px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.swipe figure{flex:0 0 min(460px,80vw);display:flex;flex-direction:column;scroll-snap-align:center;background:#f7f5ee;padding:14px 14px 20px;margin:0;box-shadow:0 24px 60px #0003;transform:rotate(var(--r,-1deg))}
+.swipe img{width:100%;height:min(58vh,500px);object-fit:contain;background:#f1eee4;display:block}
+.swipe figcaption{margin:14px 6px 0}
+.swipe .name{font-size:15px;letter-spacing:.35em;opacity:.7}
+.swipe .line{font-size:clamp(18px,2.5vw,26px);line-height:1.7;margin-top:6px}
+.swipe-nav{display:flex;gap:12px;justify-content:flex-end}
+.swipe-nav button{font:inherit;font-size:20px;width:52px;height:52px;border-radius:50%;border:1px solid #191919;background:#f7f5ee;color:#191919;cursor:pointer}
+.swipe-nav button:hover{background:#191919;color:#f7f5ee}
+.note ul{text-align:left;padding-left:1.3em;margin:22px 0}
+.note li{text-align:left}
+
+.faces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:34px;width:100%}
+.faces figure{background:#f7f5ee;padding:14px 14px 20px;margin:0;box-shadow:0 24px 60px #0003;transform:rotate(var(--r,-1deg))}
+.faces img{width:100%;height:auto;display:block;background:#fff}
+.faces figcaption{margin:14px 6px 0;font-size:clamp(18px,2.5vw,26px);line-height:1.7;text-wrap:balance}
+.mist{position:absolute;left:-20%;width:140%;height:34vh;pointer-events:none;filter:blur(18px);opacity:.55;background:radial-gradient(ellipse at 30% 50%,#f4f2ea 0 32%,transparent 68%),radial-gradient(ellipse at 72% 42%,#e9e7de 0 28%,transparent 66%);will-change:transform}
+#mist1{top:16%}#mist2{top:56%;opacity:.45}
+.window-wrap{width:min(560px,100%);margin:0}
+.window{position:relative;background:#1c1a17;padding:16px;box-shadow:0 34px 80px #0006,inset 0 0 0 2px #3a352c;transform:rotate(-.5deg)}
+.window .pane{position:relative;overflow:hidden;background:#f7f5ee;aspect-ratio:3/4}
+.window .pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#f7f5ee;filter:contrast(1.04);will-change:transform}
+.window .glass{position:absolute;inset:16px;z-index:3;pointer-events:none;background:linear-gradient(118deg,#ffffff38 0 18%,transparent 34%),radial-gradient(ellipse at 18% 88%,#00000030,transparent 55%)}
+.sill{height:18px;background:#26221d;box-shadow:0 14px 26px #0005;margin:0 -14px}
+.window-wrap figcaption{margin-top:26px;font-size:clamp(18px,2.5vw,28px);line-height:1.7}
+.window-wrap .wname{font-size:14px;letter-spacing:.4em;opacity:.7;margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){.walk{animation:none}}
+@media(max-width:640px){section{padding:10vh 6vw 14vh 10vw}.sign{font-size:56px}.lead{margin-left:20px;font-size:18px;line-height:1.95}.note{padding:30px 24px}.note h2{font-size:clamp(27px,7.6vw,34px)}.note li{font-size:19px}.swipe-head h2{font-size:clamp(27px,7.6vw,36px)}.swipe-head p{letter-spacing:.18em}.work p,.swipe .line,.window-wrap figcaption,.faces figcaption{font-size:clamp(17px,4.8vw,20px)}.swipe figure{flex-basis:min(460px,84vw)}.links a{padding:9px 14px;white-space:nowrap}}
+@media(max-width:400px){section{padding:9vh 5vw 12vh 11vw}.sign{font-size:50px}.lead{margin-left:16px;font-size:16.5px}.walk{letter-spacing:.22em;font-size:13px}.note{padding:26px 20px}.note h2{font-size:26px}.small{font-size:13.5px}.swipe .name{letter-spacing:.25em}.window{padding:12px}.window .glass{inset:12px}}
+
+.hero{gap:clamp(18px,5vw,80px)}
+.sign{writing-mode:horizontal-tb;letter-spacing:.095em;font:700 clamp(32px,6vw,93px)/1.08 Georgia,serif;margin:0}
+.lead{margin:0;line-height:1.6}
+.walk{display:inline-block;text-decoration:none;letter-spacing:.08em}
+.language{position:absolute;z-index:4;right:6vw;top:28px;display:flex;gap:18px;align-items:center;font-size:14px}
+#karakasa-kozo{scroll-margin-top:20px}
+@media(max-width:680px){.hero{flex-direction:column;align-items:flex-start;justify-content:center;gap:8px}.lead{margin:0}.sign{font-size:clamp(29px,10vw,55px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work{transition:none}}
+@media(scripting:none){.work{opacity:1;transform:rotate(var(--r,-1.5deg))}}
+</style></head><body>
+<div id="world"><div id="sun"></div>
+<img class="layer" id="far" src="../assets/img-01.webp" alt="">
+<img class="layer" id="mid" src="../assets/img-02.webp" alt="">
+<img class="layer" id="near" src="../assets/img-03.webp" alt="">
+<div class="mist" id="mist1"></div><div class="mist" id="mist2"></div>
+</div><div id="thread"></div><div id="bug">⌁</div>
+<nav class="language" aria-label="Portfolio links"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="#inquiries">Illustration inquiries</a></nav>
+<main>
+<section class="hero" id="top"><h1 class="sign">TENTENDOU</h1><div class="lead"><p>I draw living things and strange things by hand, in sumi ink and brush lettering.</p><p><a class="walk" href="#works">↓ Walk into the ink mist</a></p></div></section>
+<section id="works"><figure class="work tape" style="--r:-1.6deg"><img src="../assets/img-04.jpg" alt="Gateway from another world"><p>A doorway to the other side.</p></figure></section>
+<section class="right"><figure class="work" style="--r:1.4deg"><img src="../assets/img-05.jpg" alt="Original artwork on canvas"><p>What makes me create? A struggle and a prayer.</p></figure></section>
+<section class="right"><figure class="work" style="--r:-1.1deg;width:min(700px,100%)"><a href="https://tentendou.official.ec/items/100325403"><img src="../assets/img-06.jpg" alt="Revive, original artwork on canvas"></a><p>Revive<br>In the swirl, the Baku devours bad dreams.</p><p style="font-size:16px;letter-spacing:.12em"><a href="https://tentendou.official.ec/items/100325403">View in the shop →</a></p></figure></section>
+<section class="center"><figure class="work tape" style="--r:-.8deg;width:min(720px,100%)"><img src="../assets/img-07.jpg" alt="It Wasn’t a Dream"><p>It wasn’t a dream.<br>I’d been looking for it all along.</p></figure></section>
+<section class="center"><figure class="work" style="--r:-.4deg;width:min(760px,100%)"><img src="../assets/img-08.jpg" alt="Celestial Dragon"><p>Before you cross the bridge, it crosses the sky.</p></figure></section>
+<section><figure class="work" style="--r:1.2deg"><img src="../assets/img-09.jpg" alt="Dreaming"><p>Somewhere in the dream, I hear a river.</p></figure></section>
+<section class="swipe-sec"><div class="swipe-head"><h2>30-minute drawings<br>Yōkai</h2><p>← Swipe →</p></div>
+<div class="swipe" id="yokaiSwipe">
+<figure style="--r:-1.4deg"><img src="../assets/img-10.jpg" alt="Nekomata — two-tailed cat"><figcaption><div class="name">Nekomata — two-tailed cat</div><div class="line">The night its tail splits in two.</div></figcaption></figure>
+<figure style="--r:1.2deg"><img src="../assets/img-11.jpg" alt="Akaname — bathhouse spirit"><figcaption><div class="name">Akaname — bathhouse spirit</div><div class="line">Bathhouse grime is a feast for this one.</div></figcaption></figure>
+<figure style="--r:-1deg"><img src="../assets/img-12.jpg" alt="Oiwa — lantern ghost"><figcaption><div class="name">Oiwa — lantern ghost</div><div class="line">A grudge burns inside the lantern.</div></figcaption></figure>
+<figure style="--r:1.5deg"><img src="../assets/img-13.jpg" alt="Baku — dream eater"><figcaption><div class="name">Baku — dream eater</div><div class="line">Let this one eat your bad dreams.</div></figcaption></figure>
+<figure style="--r:-1.6deg"><img src="../assets/img-14.jpg" alt="Enenra — smoke spirit"><figcaption><div class="name">Enenra — smoke spirit</div><div class="line">The smoke gathers into a face.</div></figcaption></figure>
+<figure style="--r:1deg"><img src="../assets/img-15.jpg" alt="Funayūrei — ghosts at sea"><figcaption><div class="name">Funayūrei — ghosts at sea</div><div class="line">Never lend them a ladle. The boat will sink.</div></figcaption></figure>
+<figure style="--r:-1.2deg"><img src="../assets/img-16.jpg" alt="Kasha — fiery wheel"><figcaption><div class="name">Kasha — fiery wheel</div><div class="line">A burning wheel rolls through the night.</div></figcaption></figure>
+<figure style="--r:1.4deg"><img src="../assets/img-17.jpg" alt="Shuten-dōji — ogre"><figcaption><div class="name">Shuten-dōji — ogre</div><div class="line">At the scent of sake, the ogre grins.</div></figcaption></figure>
+<figure style="--r:-1.4deg"><img src="../assets/img-18.jpg" alt="Tsuchigumo — earth spider"><figcaption><div class="name">Tsuchigumo — earth spider</div><div class="line">At the end of the thread, a mountain waits.</div></figcaption></figure>
+<figure style="--r:1.2deg"><img src="../assets/img-19.jpg" alt="Nue — chimera"><figcaption><div class="name">Nue — chimera</div><div class="line">Its voice crosses the dark before it does.</div></figcaption></figure>
+<figure style="--r:-1deg"><img src="../assets/img-20.jpg" alt="Yuki-onna — snow woman"><figcaption><div class="name">Yuki-onna — snow woman</div><div class="line">The only thing I didn’t draw was her breath.</div></figcaption></figure>
+<figure style="--r:1.5deg"><img src="../assets/img-21.jpg" alt="Kamaitachi — wind weasel"><figcaption><div class="name">Kamaitachi — wind weasel</div><div class="line">When the wind cuts, this one is to blame.</div></figcaption></figure>
+<figure style="--r:-1.6deg"><img src="../assets/img-22.jpg" alt="Ōmukade — giant centipede"><figcaption><div class="name">Ōmukade — giant centipede</div><div class="line">It was here before the mountain.</div></figcaption></figure>
+<figure style="--r:1deg"><img src="../assets/img-23.jpg" alt="Futakuchi-onna — two-mouthed woman"><figcaption><div class="name">Futakuchi-onna — two-mouthed woman</div><div class="line">The mouth at the back cannot lie.</div></figcaption></figure>
+<figure id="karakasa-kozo" style="--r:-1.2deg"><img src="../assets/img-24.jpg" alt="Karakasa Kozō — umbrella spirit"><figcaption><div class="name">Karakasa Kozō — umbrella spirit</div><div class="line">On rainy days, our eyes meet.</div></figcaption></figure>
+</div>
+<div class="swipe-nav"><button type="button" id="yokaiPrev" aria-label="Previous yōkai">←</button><button type="button" id="yokaiNext" aria-label="Next yōkai">→</button></div></section>
+<section class="swipe-sec"><div class="swipe-head"><h2>Faces</h2></div>
+<div class="faces">
+<figure style="--r:-1.2deg"><img src="../assets/img-25.jpg" alt="A face with red eyes"><figcaption>Red eyes look back at you.</figcaption></figure>
+<figure style="--r:1.1deg"><img src="../assets/img-26.jpg" alt="A face with koi swimming through the hair"><figcaption>Koi swim through the hair.</figcaption></figure>
+</div></section>
+<section class="swipe-sec"><div class="swipe-head"><h2>What if they were<br>printed on shirts?</h2><p>← Swipe →</p></div>
+<div class="swipe" id="shirtSwipe">
+<figure style="--r:-1.3deg"><img src="../assets/img-27.jpg" alt="A face printed on a T-shirt"><figcaption><div class="name">T-shirt</div><div class="line">Put it on, and the face goes for a walk.</div></figcaption></figure>
+<figure style="--r:1.3deg"><img src="../assets/img-28.jpg" alt="A snake and a woman’s face"><figcaption><div class="name">BLACK</div><div class="line">One face in the middle of the chest.</div></figcaption></figure>
+<figure style="--r:1.2deg"><img src="../assets/img-29.jpg" alt="A face in different colorways"><figcaption><div class="name">DANDAN</div><div class="line">The same face changes shape with color.</div></figcaption></figure>
+<figure style="--r:-1deg"><img src="../assets/img-30.jpg" alt="I AM REAL"><figcaption><div class="name">REAL</div><div class="line">I AM REAL.</div></figcaption></figure>
+<figure style="--r:1.4deg"><img src="../assets/img-31.jpg" alt="Six faces"><figcaption><div class="name">Shirt study</div><div class="line">Six faces. Which one would you wear?</div></figcaption></figure>
+<figure style="--r:-1.4deg"><img src="../assets/img-32.jpg" alt="It Wasn’t a Dream"><figcaption><div class="name">It Wasn’t a Dream</div><div class="line">I wish I’d taken better care of it.</div></figcaption></figure>
+</div>
+<div class="swipe-nav"><button type="button" id="shirtPrev" aria-label="Previous shirt">←</button><button type="button" id="shirtNext" aria-label="Next shirt">→</button></div></section>
+<section><figure class="window-wrap"><div class="window"><div class="pane"><img id="if02img" src="../assets/img-33.jpg" alt="if 02"></div><div class="glass"></div></div><div class="sill"></div><figcaption><div class="wname">if 02</div>A window onto the future you didn’t choose.</figcaption></figure></section>
+<section class="center" id="inquiries"><div class="note"><h2>Have an illustration in mind?</h2><ul><li>Book covers and interior illustrations</li><li>Album artwork</li><li>Tattoo designs</li><li>Original artwork for display</li></ul>
+<p class="small">Tell me what you’d like illustrated, how it will be used, the dimensions, and your deadline. You’ll see a sketch before I move on to the final artwork.</p>
+<div class="links"><a href="https://www.instagram.com/tentendou_n/">Instagram DM</a><a href="https://contra.com/_xiphtswf">Contra</a><a href="https://tentendou.official.ec">BASE</a></div>
+<p class="small">Living things and strange things, in ink, drawn by hand.</p></div></section>
+</main><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.25});
+document.querySelectorAll('.work').forEach(e=>io.observe(e));
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let target=0,cur=0;
+const setTarget=()=>{const max=document.body.scrollHeight-innerHeight;target=max>0?scrollY/max:0};
+addEventListener('scroll',setTarget,{passive:true});addEventListener('resize',setTarget);setTarget();
+(function drift(t){cur+=(target-cur)*0.055;const p=cur,w=reduced?0:Math.sin(t/2600),w2=reduced?0:Math.sin(t/3900+1.7);
+ document.documentElement.style.setProperty('--p',p);
+ far.style.transform=`translate(${-p*90+w*10}px,${w2*12-p*18}px) scale(1.03)`;
+ mid.style.transform=`translate(${-p*215+w2*16}px,${w*16-p*44}px) scale(${1.04+p*0.02}) rotate(${w2*0.25}deg)`;
+ near.style.transform=`translate(${-p*370+w*22}px,${-p*78+w2*10}px) scale(${1.06+p*0.04}) rotate(${w*0.35}deg)`;
+ mist1.style.transform=`translateX(${p*260+w2*36}px)`;
+ mist2.style.transform=`translateX(${-p*340+w*44}px)`;
+ const im=document.getElementById('if02img');if(im)im.style.transform=`translateY(${(p-0.72)*14}px)`;
+ requestAnimationFrame(drift)})(0);
+const ys=document.getElementById('yokaiSwipe');
+function showFeaturedWork(){
+ if(location.hash==='#karakasa-kozo')document.getElementById('karakasa-kozo').scrollIntoView({block:'center',inline:'center',behavior:'instant'});
+}
+addEventListener('load',showFeaturedWork);
+addEventListener('hashchange',showFeaturedWork);
+const ystep=()=>Math.min(486,innerWidth*.8+26);
+document.getElementById('yokaiPrev').onclick=()=>ys.scrollBy({left:-ystep(),behavior:'smooth'});
+document.getElementById('yokaiNext').onclick=()=>ys.scrollBy({left:ystep(),behavior:'smooth'});
+const ss=document.getElementById('shirtSwipe');
+document.getElementById('shirtPrev').onclick=()=>ss.scrollBy({left:-ystep(),behavior:'smooth'});
+document.getElementById('shirtNext').onclick=()=>ss.scrollBy({left:ystep(),behavior:'smooth'});
+</script></body></html>
