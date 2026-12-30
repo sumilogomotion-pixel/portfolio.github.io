@@ -239,7 +239,7 @@ section.if-gallery{display:block;min-height:0;padding:clamp(32px,6vh,68px) max(7
 .if-pair img{width:100%;height:auto;display:block;object-fit:contain;background:#ece9e2}
 .if-pair .art-preview::before{content:"TENTENDOU";position:absolute;inset:0;display:grid;place-items:center;color:#fff;mix-blend-mode:difference;font:500 clamp(13px,2vw,24px)/1 Georgia,serif;letter-spacing:.16em;opacity:.13;pointer-events:none;transform:rotate(-17deg)}
 #art-dialog .preview-figure{position:relative}
-#art-dialog .preview-figure:has(img[src*="if01-display"],img[src*="img-33.jpg"])::after{content:"TENTENDOU";position:absolute;inset:0;display:grid;place-items:center;color:#fff;mix-blend-mode:difference;font:500 clamp(18px,3vw,36px)/1 Georgia,serif;letter-spacing:.18em;opacity:.13;pointer-events:none;transform:rotate(-17deg)}
+#art-dialog .preview-figure:not([data-baked-watermark="true"])::after{content:"TENTENDOU";position:absolute;inset:0;display:grid;place-items:center;color:#fff;mix-blend-mode:difference;font:500 clamp(18px,3vw,36px)/1 Georgia,serif;letter-spacing:.18em;opacity:.13;pointer-events:none;transform:rotate(-17deg)}
 .if-pair figcaption{display:flex;justify-content:space-between;gap:5px 15px;align-items:baseline;flex-wrap:wrap;margin-top:14px;line-height:1.5}
 .if-pair h3{font-size:clamp(22px,3vw,32px);font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;letter-spacing:.11em}
 .if-pair .if-info{font-size:13px;line-height:1.55;color:#ded8c8;margin:0}
@@ -404,7 +404,7 @@ document.getElementById('shirtNext').onclick=()=>ss.scrollBy({left:ystep(),behav
 (function(){function isImage(e){return e.target instanceof HTMLImageElement;}document.addEventListener('contextmenu',function(e){if(isImage(e))e.preventDefault();},true);document.addEventListener('dragstart',function(e){if(isImage(e))e.preventDefault();},true);})();
 </script><script>
 (function(){const d=document.getElementById('art-dialog'),im=document.getElementById('art-dialog-img'),title=document.getElementById('art-dialog-title'),close=d.querySelector('.preview-close');let last=null;
-document.querySelectorAll('.art-preview').forEach(b=>b.addEventListener('click',()=>{const pic=b.querySelector('img');if(!pic||typeof d.showModal!=='function')return;last=b;im.src=pic.currentSrc||pic.src;im.alt=pic.alt;title.textContent=pic.alt;d.showModal();document.documentElement.classList.add('preview-open');close.focus();}));
+document.querySelectorAll('.art-preview').forEach(b=>b.addEventListener('click',()=>{const pic=b.querySelector('img');if(!pic||typeof d.showModal!=='function')return;last=b;im.src=pic.currentSrc||pic.src;im.alt=pic.alt;im.closest('.preview-figure').dataset.bakedWatermark=String(/watermark/i.test(new URL(im.src,location.href).pathname));title.textContent=pic.alt;d.showModal();document.documentElement.classList.add('preview-open');close.focus();}));
 close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>{document.documentElement.classList.remove('preview-open');im.removeAttribute('src');if(last)last.focus({preventScroll:true});});
 })();
 </script></body></html>
