@@ -220,6 +220,8 @@ html.preview-open{overflow:hidden}
 #tattoo .tattoo-main-image{max-height:430px}
 #tattoo .tattoo-landscape{width:min(560px,100%)}
 @media(max-width:680px){#tattoo .tattoo-main-image{max-height:340px}.faces-series figure:nth-child(3){margin-top:0}}
+/* Keep detail thumbnails as the scroll items after wrapping them in zoom controls. */
+@media(max-width:680px){.tattoo-details .art-preview{flex:0 0 61%;width:61%;scroll-snap-align:start}.tattoo-details .art-preview img{width:100%;height:auto}}
 </style>
 <link rel="canonical" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/en/">
 <link rel="alternate" hreflang="ja" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
