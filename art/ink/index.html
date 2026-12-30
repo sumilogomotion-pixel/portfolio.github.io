@@ -85,6 +85,28 @@ section{min-height:100vh;display:flex;align-items:center;padding:12vh 7vw;positi
 .consultation .signature{color:#c7c4bc;margin:28px 0 0;font-size:13px;letter-spacing:.035em}
 .consultation a:focus-visible,.consult-jump:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 @media(max-width:640px){.note.consultation{padding:28px 20px;box-shadow:8px 8px 0 #0002}.consultation .services{grid-template-columns:1fr;gap:5px}.consultation .contact-actions a{width:100%;text-align:center;white-space:normal}.consultation .faq dd{font-size:15px}.consultation .section-kicker{margin-top:26px}.consultation h4{font-size:18px}.consultation .section-kicker{font-size:21px}}
+
+/* Tattoo portfolio: full composition first, detail studies grouped by work. */
+#tattoo{align-items:stretch;flex-direction:column;justify-content:center;min-height:auto;padding:clamp(48px,8vh,90px) max(7vw,42px);scroll-margin-top:16px}
+.tattoo-shell{width:min(1140px,100%);margin:0 auto;background:#f7f5eeef;padding:clamp(18px,3.5vw,48px);box-shadow:0 22px 48px #0002}
+.tattoo-title{font-weight:400;font-size:clamp(30px,4vw,48px);line-height:1.3;margin:0 0 12px}
+.tattoo-intro{max-width:690px;font-size:clamp(16px,1.6vw,19px);line-height:1.75;margin:0 0 18px}
+.tattoo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,52px);align-items:start;margin-top:28px}
+.tattoo-work{min-width:0;margin:0}
+.tattoo-work h3{font-weight:400;font-size:clamp(22px,2.1vw,28px);line-height:1.4;margin:18px 0 5px}
+.tattoo-work p{font-size:15px;line-height:1.6;margin:0 0 14px;color:#514e47}
+.tattoo-work img{width:100%;height:auto;display:block;background:#e6e3db;object-fit:contain}
+.tattoo-main-image{aspect-ratio:4/5;object-fit:contain!important}
+.tattoo-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tattoo-details img{aspect-ratio:3/4;object-fit:contain}
+.tattoo-landscape{grid-column:1/-1;width:min(740px,100%);margin:0 auto}
+.tattoo-rights{font-size:13px;line-height:1.65;color:#59564f;border-top:1px solid #c9c4b8;margin:28px 0 0;padding-top:16px}
+.tattoo-link{min-height:44px;padding:8px 0;display:inline-flex;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:5px;font-size:17px;line-height:1.4}
+.tattoo-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+img{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none}
+@media(max-width:680px){#tattoo{padding-left:28px;padding-right:14px}.tattoo-shell{padding:16px}.tattoo-grid{grid-template-columns:minmax(0,1fr);gap:34px}.tattoo-work h3{margin-top:14px}.tattoo-landscape{grid-column:auto}.tattoo-main-image{aspect-ratio:auto}.tattoo-details{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:0 0 7px;scrollbar-color:#a9a59b #f7f5ee}.tattoo-details img{flex:0 0 61%;width:61%;scroll-snap-align:start}.tattoo-intro{font-size:16px}.tattoo-link{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.walk{animation:none}}
+
 </style>
 <link rel="canonical" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
 <link rel="alternate" hreflang="ja" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
@@ -97,7 +119,7 @@ section{min-height:100vh;display:flex;align-items:center;padding:12vh 7vw;positi
 <div class="mist" id="mist1"></div><div class="mist" id="mist2"></div>
 </div><div id="thread"></div><div id="bug">⌁</div>
 <main>
-<section><h1 class="sign" style="font-weight:400;margin:0">天々堂</h1><div class="lead"><span class="nb">墨絵と筆文字で、</span><br><span class="nb">生き物と</span><span class="nb">不思議なものを</span><span class="nb">描く。</span><br><br><span class="walk">↓ <span class="nb">墨の霧を、</span><span class="nb">歩く</span></span><br><a class="consult-jump" href="#consultation">絵の相談へ</a>　<a class="consult-jump" href="en/" lang="en" hreflang="en">English</a></div></section>
+<section><h1 class="sign" style="font-weight:400;margin:0">天々堂</h1><div class="lead"><span class="nb">墨絵と筆文字で、</span><br><span class="nb">生き物と</span><span class="nb">不思議なものを</span><span class="nb">描く。</span><br><br><span class="walk">↓ <span class="nb">墨の霧を、</span><span class="nb">歩く</span></span><br><a class="consult-jump" href="#consultation">絵の相談へ</a>　<a class="consult-jump" href="#tattoo">和彫り原案</a>　<a class="consult-jump" href="en/" lang="en" hreflang="en">English</a></div></section>
 <section><figure class="work tape" style="--r:-1.6deg"><img src="assets/img-04.jpg" alt="向こう側への入口を描いた墨絵"><p><span class="nb">向こう側への、</span><span class="nb">入口。</span></p><p style="font-size:16px;letter-spacing:.12em">SOLD</p></figure></section>
 <section class="right"><figure class="work" style="--r:1.4deg"><img src="assets/img-05.jpg" alt="キャンバスの作品"><p><span class="nb">作品を作る</span><span class="nb">原動力は、</span><span class="nb">戦いと祈り。</span></p></figure></section>
 <section class="right"><figure class="work" style="--r:-1.1deg;width:min(700px,100%)"><a href="https://tenten-dou.booth.pm/items/9497063"><img src="assets/img-06.jpg" alt="Revive オリジナルアートキャンバス"></a><p>Revive<br><span class="nb">渦の中で、</span><span class="nb">獏が悪い夢を</span><span class="nb">食う。</span></p><p style="font-size:16px;letter-spacing:.12em">¥52,000 ・ 原画<br><a href="https://tenten-dou.booth.pm/items/9497063">BOOTHで見る →</a></p></figure></section>
@@ -140,6 +162,7 @@ section{min-height:100vh;display:flex;align-items:center;padding:12vh 7vw;positi
 <div class="swipe-nav"><button type="button" id="shirtPrev" aria-label="前のシャツ">←</button><button type="button" id="shirtNext" aria-label="次のシャツ">→</button></div></section>
 <section><figure class="window-wrap" id="work-if02"><div class="window"><div class="pane"><img id="if02img" src="assets/img-33.jpg" alt="if 02 の原画"></div><div class="glass"></div></div><div class="sill"></div><figcaption><div class="wname">if 02</div><span class="nb">選ばなかった</span><span class="nb">未来を、</span><span class="nb">覗く窓。</span><div style="font-size:16px;letter-spacing:.12em;margin-top:12px">¥30,000 ・ 原画<br><a href="https://tenten-dou.booth.pm/items/9218173">BOOTHで見る →</a></div></figcaption></figure></section>
 
+<section id="tattoo" aria-labelledby="tattoo-title"><div class="tattoo-shell"><h2 class="tattoo-title" id="tattoo-title">タトゥー／和彫り原案</h2><p class="tattoo-intro">妖怪や龍、日本の伝承を題材に手描きした図案です。全体の流れと細部の線、色鉛筆の質感をご覧ください。施術は行わず、図案のご依頼を承ります。</p><a class="tattoo-link" href="#consultation">和彫り原案の制作を相談する →</a><div class="tattoo-grid"><figure class="tattoo-work"><img class="tattoo-main-image" src="assets/ryu-rikishi-full-watermarked.jpg" width="820" height="1182" alt="龍と力士の全体図" loading="lazy" decoding="async" draggable="false"><figcaption><h3>龍と力士</h3><p>龍と力士の組み手、龍の流れ、波と菊を描いた背中用の和彫り原案です。</p></figcaption><div class="tattoo-details" tabindex="0" role="group" aria-label="部分写真（横にスクロールできます）"><img class="" src="assets/rikishi-face-detail-watermarked.jpg" width="675" height="900" alt="力士の表情と組み手の拡大" loading="lazy" decoding="async" draggable="false"><img class="" src="assets/ryu-head-detail-watermarked.jpg" width="675" height="900" alt="龍の顔と鱗の拡大" loading="lazy" decoding="async" draggable="false"><img class="" src="assets/ryu-kiku-detail-watermarked.jpg" width="675" height="900" alt="菊と流水の拡大" loading="lazy" decoding="async" draggable="false"></div></figure><figure class="tattoo-work"><img class="tattoo-main-image" src="assets/nurikabe-full-watermarked.jpg" width="808" height="1100" alt="ぬりかべと唐傘小僧の全体図" loading="lazy" decoding="async" draggable="false"><figcaption><h3>ぬりかべと唐傘小僧</h3><p>三つ目のぬりかべと唐傘小僧、水面に映る朱色の傘を描きました。</p></figcaption><div class="tattoo-details" tabindex="0" role="group" aria-label="部分写真（横にスクロールできます）"><img class="" src="assets/nurikabe-karakasa-detail-watermarked.jpg" width="675" height="900" alt="唐傘小僧と水面の拡大" loading="lazy" decoding="async" draggable="false"><img class="" src="assets/nurikabe-face-detail-watermarked.jpg" width="675" height="900" alt="ぬりかべの顔の拡大" loading="lazy" decoding="async" draggable="false"><img class="" src="assets/nurikabe-line-detail-watermarked.jpg" width="675" height="900" alt="ぬりかべの線と色鉛筆の拡大" loading="lazy" decoding="async" draggable="false"></div></figure><figure class="tattoo-work tattoo-landscape"><img class="" src="assets/geisha-tsubaki-dokuro-watermark-strong.jpg" width="1170" height="878" alt="芸者と椿髑髏の手描き墨絵図案" loading="lazy" decoding="async" draggable="false"><figcaption><h3>芸者と椿髑髏</h3><p>芸者の横顔と椿、鬼の髑髏を墨の濃淡と線で描いた図案です。</p></figcaption></figure></div><p class="tattoo-rights">掲載画像は鑑賞・制作実績の紹介用です。無断使用、転載、施術への転用はご遠慮ください。</p><a class="tattoo-link" href="#consultation">和彫り原案の制作を相談する →</a></div></section>
 <section class="center" id="consultation" aria-labelledby="consultation-title"><div class="note consultation">
 <h2 id="consultation-title"><span class="nb">絵の相談は、</span><br><span class="nb">ここからどうぞ。</span></h2>
 <p class="intro">生き物や、物語の中の不思議なものを、墨と筆で描いています。妖怪もそのひとつです。表紙や挿絵などの制作もご相談ください。</p>
@@ -185,4 +208,7 @@ document.getElementById('yokaiNext').onclick=()=>ys.scrollBy({left:ystep(),behav
 const ss=document.getElementById('shirtSwipe');
 document.getElementById('shirtPrev').onclick=()=>ss.scrollBy({left:-ystep(),behavior:'smooth'});
 document.getElementById('shirtNext').onclick=()=>ss.scrollBy({left:ystep(),behavior:'smooth'});
+</script><script>
+/* Image-only deterrent; normal text, links and swipe remain available. */
+(function(){function isImage(e){return e.target instanceof HTMLImageElement;}document.addEventListener('contextmenu',function(e){if(isImage(e))e.preventDefault();},true);document.addEventListener('dragstart',function(e){if(isImage(e))e.preventDefault();},true);})();
 </script></body></html>

@@ -84,6 +84,8 @@ footer{background:#26324a;color:#fff;text-align:center;padding:70px 20px}footer 
 @media(max-width:640px){h2 small{font-size:14px;letter-spacing:.14em}nav{font-size:14px;max-width:97vw}nav a{padding:0 12px}section{padding:75px 16px}.bubble{font-size:18px;margin:20px 4px}.goods{padding:20px 14px}.friend h3{font-size:28px}.japan-mapbox{padding:14px 10px}.japan-map{gap:3px;padding:8px}.japan-tile{border-width:1.5px}.seasons{padding:20px 14px}.japan-hero{margin:0 auto}}
 @media(max-width:520px){nav{top:8px;max-width:97vw;padding:3px;border-width:2.5px;box-shadow:0 3px 0 #26324a}nav a{min-height:44px;padding:0 11px}.hero{padding:92px 16px 70px}h1{font-size:clamp(40px,12.5vw,64px)}h2{font-size:clamp(30px,9vw,44px)}.scene p{font-size:19px}.friend h3{font-size:26px}.friend p{font-size:16px}.season-card h4{font-size:24px}.season-card p{font-size:15px}.good{padding:18px}.good b{font-size:19px}.japan-lead{font-size:17px}.japan-hero figcaption{font-size:18px}.bubble{padding:10px 16px}footer{padding:56px 16px}footer a{white-space:nowrap;font-size:15px}}
 @media(max-width:400px){.talk{font-size:16px;padding:7px 12px}section{padding:64px 12px}.seasons{padding:18px 10px}.japan-mapbox{padding:12px 6px}.japan-map{gap:2px;padding:5px}.japan-tile{font-size:8px;border-width:1px}.japan-tile.long{font-size:6.5px;letter-spacing:-.1em}.japan-region,.japan-chip{font-size:15px;padding:9px 13px}.goods{padding:16px 10px}.cards{gap:20px}.friend{padding:14px;box-shadow:6px 6px 0 #26324a}.scene{flex-basis:min(430px,86vw)}.season-card{flex-basis:min(400px,84vw)}.gacha{width:210px;height:280px}.dreams span{padding:9px 13px;font-size:15px}}
+
+img{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none}
 </style></head><body>
 <nav aria-label="村のメニュー"><a href="#top">むら</a><a href="#scenes">ひとこま</a><a href="#friends">なかま</a><a href="#japan">日本めぐり</a><a href="#shop">おみせやさん</a><a href="#wish">あったらいいな</a></nav>
 <header class="hero" id="top"><div class="cloud" style="left:6%;top:15%"></div><div class="cloud" style="right:8%;top:28%;animation-delay:-6s"></div>
@@ -238,4 +240,7 @@ document.querySelectorAll('.season-card').forEach(c=>{makeTalk(c,c.dataset.say.s
 
 addEventListener('scroll',()=>{const max=document.body.scrollHeight-innerHeight,p=scrollY/max;
  runner.style.left=(-90+p*(innerWidth+180))+'px';runner.style.transform=`translateY(${Math.sin(scrollY/55)*7}px) rotate(${Math.sin(scrollY/70)*3}deg)`},{passive:true});
+</script><script>
+/* Image-only deterrent; normal text, links and swipe remain available. */
+(function(){function isImage(e){return e.target instanceof HTMLImageElement;}document.addEventListener('contextmenu',function(e){if(isImage(e))e.preventDefault();},true);document.addEventListener('dragstart',function(e){if(isImage(e))e.preventDefault();},true);})();
 </script></body></html>
