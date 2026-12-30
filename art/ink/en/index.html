@@ -129,6 +129,97 @@ section.originals-more{min-height:0;justify-content:center;padding:20px max(7vw,
 .originals-more .sale-name{font-size:clamp(16px,1.8vw,20px)}
 .originals-more .sale-meta{font-size:13px;color:#524f48;text-align:right;flex-shrink:0}
 @media(max-width:680px){section.originals-more{padding:12px 14px 34px 28px}.originals-more-inner{padding:16px}.originals-more a{gap:8px}.originals-more .sale-meta{font-size:12px}}
+
+/* Compact staggered gallery: keep the ink-mist story while revealing the next work. */
+main>section:first-child{min-height:min(76vh,680px);padding-top:clamp(36px,8vh,92px);padding-bottom:clamp(36px,7vh,76px)}
+section.compact-gallery{display:block;min-height:0;padding:clamp(30px,5vh,58px) max(7vw,40px) clamp(36px,6vh,70px);scroll-margin-top:16px}
+.compact-gallery-inner{max-width:1000px;margin:0 auto}
+.compact-gallery-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 24px}
+.compact-gallery-head h2{font-weight:400;font-size:clamp(25px,4vw,42px);margin:0}
+.compact-gallery-head p,.faces-note{font-size:14px;line-height:1.7;margin:0;color:#514e47}
+.staggered-works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(18px,4vw,50px)}
+.staggered-works .work{width:min(390px,100%)!important;opacity:1;transform:rotate(var(--r,0deg));margin:0;justify-self:center;padding:10px 10px 14px;transition:none}
+.staggered-works .work:nth-child(2){margin-top:clamp(55px,9vw,118px)}
+.staggered-works .work:nth-child(3){margin-top:clamp(-55px,-4vw,-18px)}
+.staggered-works .work img{max-height:390px;object-fit:contain;background:#f7f5ee}
+.staggered-works .work p{font-size:clamp(16px,1.8vw,21px);line-height:1.55;margin:9px 3px 0}
+.staggered-works .work p:last-child{font-size:14px!important;letter-spacing:0!important;line-height:1.5}
+.staggered-works .work p:last-child a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;line-height:1.3;text-underline-offset:3px}
+.art-preview{position:relative;display:block;width:100%;border:0;padding:0;background:transparent;color:inherit;cursor:zoom-in;text-align:inherit;font:inherit}
+.art-preview:focus-visible{outline:2px solid #171717;outline-offset:4px}
+.art-preview::after{content:"⤢";position:absolute;right:6px;bottom:6px;display:grid;place-items:center;width:29px;height:29px;border:1px solid #242321;background:#f7f5eee8;color:#171717;border-radius:50%;font:20px/1 sans-serif;pointer-events:none}
+.swipe-sec{min-height:0;padding-top:clamp(38px,6vh,76px);padding-bottom:clamp(28px,5vh,60px)}
+.swipe{gap:20px;padding-top:12px;padding-bottom:22px}
+.swipe figure{flex-basis:min(330px,70vw);padding:10px 10px 14px;box-shadow:0 14px 28px #0002}
+.swipe img{height:min(43vh,340px)}
+.swipe .line{font-size:clamp(16px,1.8vw,22px)}
+section.faces-section{display:block;min-height:0;padding:clamp(42px,7vh,84px) max(7vw,40px);scroll-margin-top:18px}
+.faces-section-inner{max-width:1040px;margin:0 auto}
+.faces-section .swipe-head{justify-content:space-between;margin:0 0 22px}
+.faces-section .swipe-head p{letter-spacing:0;font-size:14px}
+.faces-series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);align-items:start}
+.faces-series figure{min-width:0;margin:0;padding:10px 10px 14px;background:#f7f5ee;box-shadow:0 14px 32px #0002;transform:rotate(var(--r,0deg))}
+.faces-series img{display:block;width:100%;height:auto;aspect-ratio:7/9;object-fit:contain;background:#f7f5ee}
+.faces-series figcaption{margin:10px 3px 0;line-height:1.55}
+.face-number{display:block;font-size:12px;letter-spacing:.15em;color:#625e56}
+.face-title{font-weight:400;font-size:clamp(19px,2.2vw,27px);line-height:1.3;margin:5px 0}
+.face-line{font-size:clamp(14px,1.6vw,18px);margin:6px 0 10px}
+.face-purchase{border-top:1px solid #c9c4b8;padding-top:8px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:13px}
+.face-purchase a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px;line-height:1.25}
+.faces-note{margin:16px 0 0}
+section.compact-window{min-height:0;justify-content:center;padding:clamp(42px,7vh,76px) max(7vw,40px)}
+.compact-window .window-wrap{width:min(420px,90%)}
+.window .pane>.art-preview{position:absolute;inset:0;height:100%;z-index:2}
+.window .pane>.art-preview::after{z-index:4}
+#art-dialog{border:0;padding:0;width:min(94vw,1060px);max-width:94vw;max-height:94dvh;color:#f7f5ee;background:#191919;box-shadow:0 12px 70px #0006;overflow:auto;z-index:99}
+#art-dialog::backdrop{background:rgba(16,15,13,.84)}
+#art-dialog[open]{display:flex;flex-direction:column}
+#art-dialog .preview-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;position:sticky;top:0;background:#191919;z-index:1}
+#art-dialog .preview-header p{margin:0;line-height:1.45;font-size:15px}
+#art-dialog .preview-close{min-width:44px;min-height:44px;border:1px solid #eae6db;border-radius:50%;font:26px/1 sans-serif;background:#191919;color:#f7f5ee;cursor:pointer}
+#art-dialog .preview-close:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#art-dialog .preview-figure{margin:0;padding:0 12px 16px;display:grid;place-items:center}
+#art-dialog .preview-figure img{max-width:100%;max-height:calc(88dvh - 64px);object-fit:contain;display:block}
+html.preview-open{overflow:hidden}
+@media(max-width:680px){
+ main>section:first-child{min-height:68vh;padding-top:7vh;padding-bottom:7vh}
+ section.compact-gallery,section.faces-section{padding:32px 14px 40px 28px}
+ .compact-gallery-head{margin-bottom:20px}
+ .staggered-works{gap:14px}
+ .staggered-works .work{padding:6px 6px 9px}
+ .staggered-works .work:nth-child(2){margin-top:48px}
+ .staggered-works .work:nth-child(3){margin-top:-18px}
+ .staggered-works .work p{font-size:15px;line-height:1.5;margin:7px 2px 0}
+ .staggered-works .work p:last-child{font-size:12px!important}
+ .staggered-works .work p:last-child a{font-size:12px}
+ .staggered-works .tape:before{width:55px;height:16px;top:-8px;left:34%}
+ .art-preview::after{right:4px;bottom:4px;width:25px;height:25px;font-size:18px}
+ .swipe-sec{padding:34px 14px 28px 28px}
+ .swipe figure{flex-basis:min(280px,68vw)}
+ .swipe img{height:min(40vh,290px)}
+ .faces-series{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .faces-series figure{padding:6px 6px 9px}
+ .faces-series figure:nth-child(2){margin-top:38px}
+ .faces-series figure:nth-child(3){grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center;margin-top:-12px}
+ .face-title{font-size:18px}
+ .face-number{font-size:11px}
+ .face-line{font-size:13px;margin:5px 0 8px}
+ .face-purchase{font-size:12px}
+ .face-purchase a{font-size:12px;min-height:44px}
+ .faces-note{font-size:12px}
+ section.compact-window{padding:34px 18px 40px 30px}
+ .compact-window .window-wrap{width:min(330px,83%)}
+ #art-dialog .preview-header{padding:5px 8px}
+ #art-dialog .preview-figure{padding:0 6px 8px}
+}
+@media(prefers-reduced-motion:reduce){.staggered-works .work{transition:none}}
+
+/* No negative offsets: keep each caption and purchase link free of overlap. */
+.staggered-works .work:nth-child(3){margin-top:0}
+.faces-series figure:nth-child(3){margin-top:0}
+#tattoo .tattoo-main-image{max-height:430px}
+#tattoo .tattoo-landscape{width:min(560px,100%)}
+@media(max-width:680px){#tattoo .tattoo-main-image{max-height:340px}.faces-series figure:nth-child(3){margin-top:0}}
 </style>
 <link rel="canonical" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/en/">
 <link rel="alternate" hreflang="ja" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
@@ -140,52 +231,49 @@ section.originals-more{min-height:0;justify-content:center;padding:20px max(7vw,
 <img class="layer" id="near" src="../assets/img-03.webp" alt="">
 <div class="mist" id="mist1"></div><div class="mist" id="mist2"></div>
 </div><div id="thread"></div><div id="bug">⌁</div>
-<nav class="language" aria-label="Portfolio links"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="#inquiries">Illustration inquiries</a><a href="#tattoo">Tattoo designs</a></nav>
+<nav class="language" aria-label="Portfolio links"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="#inquiries">Illustration inquiries</a><a href="#tattoo">Tattoo designs</a><a href="#faces">Faces</a></nav>
 <main>
 <section class="hero" id="top"><h1 class="sign">TENTENDOU</h1><div class="lead"><p>I draw living things and strange things by hand, in sumi ink and brush lettering.</p><p><a class="walk" href="#works">↓ Walk into the ink mist</a></p></div></section>
-<section id="works"><figure class="work tape" style="--r:-1.6deg"><img src="../assets/img-04.jpg" alt="Gateway from another world"><p>A doorway to the other side.</p><p style="font-size:16px;letter-spacing:.12em">SOLD</p></figure></section>
-<section class="right"><figure class="work" style="--r:1.4deg"><a href="https://tentendou.official.ec/items/168160132" aria-label="View the original canvas artwork"><img src="../assets/img-05.jpg" alt="Original artwork on canvas"></a><p>What makes me create? A struggle and a prayer.</p><p style="font-size:16px;letter-spacing:.12em">Quiet Stir · ¥52,000 · Original<br><a href="https://tentendou.official.ec/items/168160132">View on BASE →</a></p></figure></section>
-<section class="right"><figure class="work" style="--r:-1.1deg;width:min(700px,100%)"><a href="https://booth.pm/en/items/9497063"><img src="../assets/img-06.jpg" alt="Revive, original artwork on canvas"></a><p>Revive<br>In the swirl, the Baku devours bad dreams.</p><p style="font-size:16px;letter-spacing:.12em">¥52,000 · Original<br><a href="https://booth.pm/en/items/9497063">View on BOOTH →</a></p></figure></section>
-<section class="center"><figure class="work tape" style="--r:-.8deg;width:min(720px,100%)"><a href="https://booth.pm/en/items/9526241" aria-label="View the original artwork"><img src="../assets/img-07.jpg" alt="It Wasn’t a Dream"></a><p>It wasn’t a dream.<br>I’d been looking for it all along.</p><p style="font-size:16px;letter-spacing:.12em">Where Sound Dwells · ¥15,000 · Original<br><a href="https://booth.pm/en/items/9526241">View on BOOTH →</a></p></figure></section>
+<section class="compact-gallery" id="works" aria-labelledby="works-title"><div class="compact-gallery-inner"><div class="compact-gallery-head"><h2 id="works-title">Original artworks</h2><p>Tap a work to enlarge</p></div><div class="staggered-works"><figure class="work tape" style="--r:-1.6deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Gateway from another world"><img src="../assets/img-04.jpg" alt="Gateway from another world"></button><p>A doorway to the other side.</p><p style="font-size:16px;letter-spacing:.12em">SOLD</p></figure>
+<figure class="work" style="--r:1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Original artwork on canvas"><img src="../assets/img-05.jpg" alt="Original artwork on canvas"></button><p>What makes me create? A struggle and a prayer.</p><p style="font-size:16px;letter-spacing:.12em">Quiet Stir · ¥52,000 · Original<br><a href="https://tentendou.official.ec/items/168160132">View on BASE →</a></p></figure>
+<figure class="work" style="--r:-1.1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Revive, original artwork on canvas"><img src="../assets/img-06.jpg" alt="Revive, original artwork on canvas"></button><p>Revive<br>In the swirl, the Baku devours bad dreams.</p><p style="font-size:16px;letter-spacing:.12em">¥52,000 · Original<br><a href="https://booth.pm/en/items/9497063">View on BOOTH →</a></p></figure></div></div></section>
 <section class="originals-more" id="originals-more" aria-labelledby="more-originals-title"><div class="originals-more-inner"><h2 id="more-originals-title">More original artworks</h2><ul><li><a href="https://tentendou.official.ec/items/86578542"><span class="sale-name">Celestial Dragon</span><span class="sale-meta">¥27,000 · BASE →</span></a></li><li><a href="https://booth.pm/en/items/9218191"><span class="sale-name">Dreaming</span><span class="sale-meta">¥15,000 · BOOTH →</span></a></li></ul></div></section>
 
 <section class="swipe-sec"><div class="swipe-head"><h2>30-minute drawings<br>Yōkai</h2><p>← Swipe →</p></div>
 <div class="swipe" id="yokaiSwipe">
-<figure style="--r:-1.4deg"><img src="../assets/img-10.jpg" alt="Nekomata — two-tailed cat"><figcaption><div class="name">Nekomata — two-tailed cat</div><div class="line">The night its tail splits in two.</div></figcaption></figure>
-<figure style="--r:1.2deg"><img src="../assets/img-11.jpg" alt="Akaname — bathhouse spirit"><figcaption><div class="name">Akaname — bathhouse spirit</div><div class="line">Bathhouse grime is a feast for this one.</div></figcaption></figure>
-<figure style="--r:-1deg"><img src="../assets/img-12.jpg" alt="Oiwa — lantern ghost"><figcaption><div class="name">Oiwa — lantern ghost</div><div class="line">A grudge burns inside the lantern.</div></figcaption></figure>
-<figure style="--r:1.5deg"><img src="../assets/img-13.jpg" alt="Baku — dream eater"><figcaption><div class="name">Baku — dream eater</div><div class="line">Let this one eat your bad dreams.</div></figcaption></figure>
-<figure style="--r:-1.6deg"><img src="../assets/img-14.jpg" alt="Enenra — smoke spirit"><figcaption><div class="name">Enenra — smoke spirit</div><div class="line">The smoke gathers into a face.</div></figcaption></figure>
-<figure style="--r:1deg"><img src="../assets/img-15.jpg" alt="Funayūrei — ghosts at sea"><figcaption><div class="name">Funayūrei — ghosts at sea</div><div class="line">Never lend them a ladle. The boat will sink.</div></figcaption></figure>
-<figure style="--r:-1.2deg"><img src="../assets/img-16.jpg" alt="Kasha — fiery wheel"><figcaption><div class="name">Kasha — fiery wheel</div><div class="line">A burning wheel rolls through the night.</div></figcaption></figure>
-<figure style="--r:1.4deg"><img src="../assets/img-17.jpg" alt="Shuten-dōji — ogre"><figcaption><div class="name">Shuten-dōji — ogre</div><div class="line">At the scent of sake, the ogre grins.</div></figcaption></figure>
-<figure style="--r:-1.4deg"><img src="../assets/img-18.jpg" alt="Tsuchigumo — earth spider"><figcaption><div class="name">Tsuchigumo — earth spider</div><div class="line">At the end of the thread, a mountain waits.</div></figcaption></figure>
-<figure style="--r:1.2deg"><img src="../assets/img-19.jpg" alt="Nue — chimera"><figcaption><div class="name">Nue — chimera</div><div class="line">Its voice crosses the dark before it does.</div></figcaption></figure>
-<figure style="--r:-1deg"><img src="../assets/img-20.jpg" alt="Yuki-onna — snow woman"><figcaption><div class="name">Yuki-onna — snow woman</div><div class="line">The only thing I didn’t draw was her breath.</div></figcaption></figure>
-<figure style="--r:1.5deg"><img src="../assets/img-21.jpg" alt="Kamaitachi — wind weasel"><figcaption><div class="name">Kamaitachi — wind weasel</div><div class="line">When the wind cuts, this one is to blame.</div></figcaption></figure>
-<figure style="--r:-1.6deg"><img src="../assets/img-22.jpg" alt="Ōmukade — giant centipede"><figcaption><div class="name">Ōmukade — giant centipede</div><div class="line">It was here before the mountain.</div></figcaption></figure>
-<figure style="--r:1deg"><img src="../assets/img-23.jpg" alt="Futakuchi-onna — two-mouthed woman"><figcaption><div class="name">Futakuchi-onna — two-mouthed woman</div><div class="line">The mouth at the back cannot lie.</div></figcaption></figure>
-<figure id="karakasa-kozo" style="--r:-1.2deg"><img src="../assets/img-24.jpg" alt="Karakasa Kozō — umbrella spirit"><figcaption><div class="name">Karakasa Kozō — umbrella spirit</div><div class="line">On rainy days, our eyes meet.</div></figcaption></figure>
+<figure style="--r:-1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Nekomata — two-tailed cat"><img src="../assets/img-10.jpg" alt="Nekomata — two-tailed cat"></button><figcaption><div class="name">Nekomata — two-tailed cat</div><div class="line">The night its tail splits in two.</div></figcaption></figure>
+<figure style="--r:1.2deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Akaname — bathhouse spirit"><img src="../assets/img-11.jpg" alt="Akaname — bathhouse spirit"></button><figcaption><div class="name">Akaname — bathhouse spirit</div><div class="line">Bathhouse grime is a feast for this one.</div></figcaption></figure>
+<figure style="--r:-1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Oiwa — lantern ghost"><img src="../assets/img-12.jpg" alt="Oiwa — lantern ghost"></button><figcaption><div class="name">Oiwa — lantern ghost</div><div class="line">A grudge burns inside the lantern.</div></figcaption></figure>
+<figure style="--r:1.5deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Baku — dream eater"><img src="../assets/img-13.jpg" alt="Baku — dream eater"></button><figcaption><div class="name">Baku — dream eater</div><div class="line">Let this one eat your bad dreams.</div></figcaption></figure>
+<figure style="--r:-1.6deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Enenra — smoke spirit"><img src="../assets/img-14.jpg" alt="Enenra — smoke spirit"></button><figcaption><div class="name">Enenra — smoke spirit</div><div class="line">The smoke gathers into a face.</div></figcaption></figure>
+<figure style="--r:1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Funayūrei — ghosts at sea"><img src="../assets/img-15.jpg" alt="Funayūrei — ghosts at sea"></button><figcaption><div class="name">Funayūrei — ghosts at sea</div><div class="line">Never lend them a ladle. The boat will sink.</div></figcaption></figure>
+<figure style="--r:-1.2deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Kasha — fiery wheel"><img src="../assets/img-16.jpg" alt="Kasha — fiery wheel"></button><figcaption><div class="name">Kasha — fiery wheel</div><div class="line">A burning wheel rolls through the night.</div></figcaption></figure>
+<figure style="--r:1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Shuten-dōji — ogre"><img src="../assets/img-17.jpg" alt="Shuten-dōji — ogre"></button><figcaption><div class="name">Shuten-dōji — ogre</div><div class="line">At the scent of sake, the ogre grins.</div></figcaption></figure>
+<figure style="--r:-1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Tsuchigumo — earth spider"><img src="../assets/img-18.jpg" alt="Tsuchigumo — earth spider"></button><figcaption><div class="name">Tsuchigumo — earth spider</div><div class="line">At the end of the thread, a mountain waits.</div></figcaption></figure>
+<figure style="--r:1.2deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Nue — chimera"><img src="../assets/img-19.jpg" alt="Nue — chimera"></button><figcaption><div class="name">Nue — chimera</div><div class="line">Its voice crosses the dark before it does.</div></figcaption></figure>
+<figure style="--r:-1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Yuki-onna — snow woman"><img src="../assets/img-20.jpg" alt="Yuki-onna — snow woman"></button><figcaption><div class="name">Yuki-onna — snow woman</div><div class="line">The only thing I didn’t draw was her breath.</div></figcaption></figure>
+<figure style="--r:1.5deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Kamaitachi — wind weasel"><img src="../assets/img-21.jpg" alt="Kamaitachi — wind weasel"></button><figcaption><div class="name">Kamaitachi — wind weasel</div><div class="line">When the wind cuts, this one is to blame.</div></figcaption></figure>
+<figure style="--r:-1.6deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Ōmukade — giant centipede"><img src="../assets/img-22.jpg" alt="Ōmukade — giant centipede"></button><figcaption><div class="name">Ōmukade — giant centipede</div><div class="line">It was here before the mountain.</div></figcaption></figure>
+<figure style="--r:1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Futakuchi-onna — two-mouthed woman"><img src="../assets/img-23.jpg" alt="Futakuchi-onna — two-mouthed woman"></button><figcaption><div class="name">Futakuchi-onna — two-mouthed woman</div><div class="line">The mouth at the back cannot lie.</div></figcaption></figure>
+<figure id="karakasa-kozo" style="--r:-1.2deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Karakasa Kozō — umbrella spirit"><img src="../assets/img-24.jpg" alt="Karakasa Kozō — umbrella spirit"></button><figcaption><div class="name">Karakasa Kozō — umbrella spirit</div><div class="line">On rainy days, our eyes meet.</div></figcaption></figure>
 </div>
 <div class="swipe-nav"><button type="button" id="yokaiPrev" aria-label="Previous yōkai">←</button><button type="button" id="yokaiNext" aria-label="Next yōkai">→</button></div></section>
-<section class="swipe-sec"><div class="swipe-head"><h2>Faces</h2></div>
-<div class="faces">
-<figure style="--r:-1.2deg"><img src="../assets/img-25.jpg" alt="A face with red eyes"><figcaption>Red eyes look back at you.</figcaption></figure>
-<figure style="--r:1.1deg"><img src="../assets/img-26.jpg" alt="A face with koi swimming through the hair"><figcaption>Koi swim through the hair.</figcaption></figure>
-</div></section>
+<section class="faces-section" id="faces" aria-labelledby="faces-title"><div class="faces-section-inner"><div class="swipe-head"><h2 id="faces-title">Faces — a series</h2><p>Three hand-drawn canvas originals · 14 × 18 cm each</p></div><div class="faces-series"><figure style="--r:-0.9deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: 蛇影 (HellNoise)"><img src="../assets/img-25.jpg" alt="蛇影 (HellNoise)" loading="lazy"></button><figcaption><span class="face-number">01 / 03</span><h3 class="face-title">蛇影 (HellNoise)</h3><p class="face-line">Red eyes look back at you.</p><div class="face-purchase"><span>¥15,000</span><a href="https://booth.pm/en/items/9526264" aria-label="View original artwork 蛇影 (HellNoise)">View on BOOTH →</a></div></figcaption></figure>
+<figure style="--r:.75deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Water Memories（Mizu no Kioku）"><img src="../assets/img-26.jpg" alt="Water Memories（Mizu no Kioku）" loading="lazy"></button><figcaption><span class="face-number">02 / 03</span><h3 class="face-title">Water Memories（Mizu no Kioku）</h3><p class="face-line">Koi swim through the hair.</p><div class="face-purchase"><span>¥15,000</span><a href="https://booth.pm/en/items/9526270" aria-label="View original artwork Water Memories（Mizu no Kioku）">View on BOOTH →</a></div></figcaption></figure>
+<figure style="--r:-.5deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Where Sound Dwells"><img src="../assets/img-07.jpg" alt="Where Sound Dwells" loading="lazy"></button><figcaption><span class="face-number">03 / 03</span><h3 class="face-title">Where Sound Dwells</h3><p class="face-line">It wasn’t a dream. I’d been looking for it all along.</p><div class="face-purchase"><span>¥15,000</span><a href="https://booth.pm/en/items/9526241" aria-label="View original artwork Where Sound Dwells">View on BOOTH →</a></div></figcaption></figure></div><p class="faces-note">Tap the image to enlarge it. See each shop page for photographs of the actual canvas and purchase details.</p></div></section>
 <section class="swipe-sec"><div class="swipe-head"><h2>What if they were<br>printed on shirts?</h2><p>← Swipe →</p></div>
 <div class="swipe" id="shirtSwipe">
-<figure style="--r:-1.3deg"><img src="../assets/img-27.jpg" alt="A face printed on a T-shirt"><figcaption><div class="name">T-shirt</div><div class="line">Put it on, and the face goes for a walk.</div></figcaption></figure>
-<figure style="--r:1.3deg"><img src="../assets/img-28.jpg" alt="A snake and a woman’s face"><figcaption><div class="name">BLACK</div><div class="line">One face in the middle of the chest.</div></figcaption></figure>
-<figure style="--r:1.2deg"><img src="../assets/img-29.jpg" alt="A face in different colorways"><figcaption><div class="name">DANDAN</div><div class="line">The same face changes shape with color.</div></figcaption></figure>
-<figure style="--r:-1deg"><img src="../assets/img-30.jpg" alt="I AM REAL"><figcaption><div class="name">REAL</div><div class="line">I AM REAL.</div></figcaption></figure>
-<figure style="--r:1.4deg"><img src="../assets/img-31.jpg" alt="Six faces"><figcaption><div class="name">Shirt study</div><div class="line">Six faces. Which one would you wear?</div></figcaption></figure>
-<figure style="--r:-1.4deg"><img src="../assets/img-32.jpg" alt="It Wasn’t a Dream"><figcaption><div class="name">It Wasn’t a Dream</div><div class="line">I wish I’d taken better care of it.</div></figcaption></figure>
+<figure style="--r:-1.3deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: A face printed on a T-shirt"><img src="../assets/img-27.jpg" alt="A face printed on a T-shirt"></button><figcaption><div class="name">T-shirt</div><div class="line">Put it on, and the face goes for a walk.</div></figcaption></figure>
+<figure style="--r:1.3deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: A snake and a woman’s face"><img src="../assets/img-28.jpg" alt="A snake and a woman’s face"></button><figcaption><div class="name">BLACK</div><div class="line">One face in the middle of the chest.</div></figcaption></figure>
+<figure style="--r:1.2deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: A face in different colorways"><img src="../assets/img-29.jpg" alt="A face in different colorways"></button><figcaption><div class="name">DANDAN</div><div class="line">The same face changes shape with color.</div></figcaption></figure>
+<figure style="--r:-1deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: I AM REAL"><img src="../assets/img-30.jpg" alt="I AM REAL"></button><figcaption><div class="name">REAL</div><div class="line">I AM REAL.</div></figcaption></figure>
+<figure style="--r:1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Six faces"><img src="../assets/img-31.jpg" alt="Six faces"></button><figcaption><div class="name">Shirt study</div><div class="line">Six faces. Which one would you wear?</div></figcaption></figure>
+<figure style="--r:-1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: It Wasn’t a Dream"><img src="../assets/img-32.jpg" alt="It Wasn’t a Dream"></button><figcaption><div class="name">It Wasn’t a Dream</div><div class="line">I wish I’d taken better care of it.</div></figcaption></figure>
 </div>
 <div class="swipe-nav"><button type="button" id="shirtPrev" aria-label="Previous shirt">←</button><button type="button" id="shirtNext" aria-label="Next shirt">→</button></div></section>
-<section><figure class="window-wrap"><div class="window"><div class="pane"><img id="if02img" src="../assets/img-33.jpg" alt="if 02, original artwork"></div><div class="glass"></div></div><div class="sill"></div><figcaption><div class="wname">if 02</div>A window onto the future you didn’t choose.<div style="font-size:16px;letter-spacing:.12em;margin-top:12px">¥30,000 · Original<br><a href="https://booth.pm/en/items/9218173">View on BOOTH →</a></div></figcaption></figure></section>
+<section class="compact-window"><figure class="window-wrap"><div class="window"><div class="pane"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: if 02, original artwork"><img id="if02img" src="../assets/img-33.jpg" alt="if 02, original artwork"></button></div><div class="glass"></div></div><div class="sill"></div><figcaption><div class="wname">if 02</div>A window onto the future you didn’t choose.<div style="font-size:16px;letter-spacing:.12em;margin-top:12px">¥30,000 · Original<br><a href="https://booth.pm/en/items/9218173">View on BOOTH →</a></div></figcaption></figure></section>
 
-<section id="tattoo" aria-labelledby="tattoo-title"><div class="tattoo-shell"><h2 class="tattoo-title" id="tattoo-title">Hand-drawn Japanese Tattoo & Irezumi Designs</h2><p class="tattoo-intro">Every design is original artwork drawn by hand on paper, using ink and coloured pencils. The close-up photographs reveal real ink lines and pencil textures. I create custom designs for tattoo artists and clients; tattooing is not offered.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a><div class="tattoo-grid"><figure class="tattoo-work"><img class="tattoo-main-image" src="../assets/ryu-rikishi-full-watermarked.jpg" width="820" height="1182" alt="Full drawing of a dragon and sumo wrestler" loading="lazy" decoding="async" draggable="false"><figcaption><h3>Dragon &amp; Sumo Wrestler</h3><p>A large back-piece concept featuring a sumo wrestler and dragon, with waves and chrysanthemums.</p></figcaption><div class="tattoo-details" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><img class="" src="../assets/rikishi-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the sumo wrestler" loading="lazy" decoding="async" draggable="false"><img class="" src="../assets/ryu-head-detail-watermarked.jpg" width="675" height="900" alt="Detail of the dragon’s head and scales" loading="lazy" decoding="async" draggable="false"><img class="" src="../assets/ryu-kiku-detail-watermarked.jpg" width="675" height="900" alt="Detail of chrysanthemums and waves" loading="lazy" decoding="async" draggable="false"></div></figure><figure class="tattoo-work"><img class="tattoo-main-image" src="../assets/nurikabe-full-watermarked.jpg" width="808" height="1100" alt="Full drawing of Nurikabe and Karakasa" loading="lazy" decoding="async" draggable="false"><figcaption><h3>Nurikabe &amp; Karakasa</h3><p>A three-eyed Nurikabe meets a Karakasa yōkai reflected in the water.</p></figcaption><div class="tattoo-details tattoo-details--pair" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><img class="" src="../assets/nurikabe-karakasa-detail-watermarked.jpg" width="675" height="900" alt="Detail of the umbrella yōkai and reflection" loading="lazy" decoding="async" draggable="false"><img class="" src="../assets/nurikabe-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the face of Nurikabe" loading="lazy" decoding="async" draggable="false"></div></figure><figure class="tattoo-work tattoo-landscape"><img class="" src="../assets/geisha-tsubaki-dokuro-watermark-strong.jpg" width="1170" height="878" alt="Hand-drawn geisha, camellia and oni skull design" loading="lazy" decoding="async" draggable="false"><figcaption><h3>Geisha, Camellia &amp; Skull</h3><p>A geisha in profile, camellia and oni skull drawn in bold black ink.</p></figcaption></figure></div><p class="tattoo-rights">Portfolio images are for viewing only. Reproduction, tattoo use or redistribution requires permission.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a></div></section>
+<section id="tattoo" aria-labelledby="tattoo-title"><div class="tattoo-shell"><h2 class="tattoo-title" id="tattoo-title">Hand-drawn Japanese Tattoo & Irezumi Designs</h2><p class="tattoo-intro">Every design is original artwork drawn by hand on paper, using ink and coloured pencils. The close-up photographs reveal real ink lines and pencil textures. I create custom designs for tattoo artists and clients; tattooing is not offered.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a><div class="tattoo-grid"><figure class="tattoo-work"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Full drawing of a dragon and sumo wrestler"><img class="tattoo-main-image" src="../assets/ryu-rikishi-full-watermarked.jpg" width="820" height="1182" alt="Full drawing of a dragon and sumo wrestler" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Dragon &amp; Sumo Wrestler</h3><p>A large back-piece concept featuring a sumo wrestler and dragon, with waves and chrysanthemums.</p></figcaption><div class="tattoo-details" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the sumo wrestler"><img class="" src="../assets/rikishi-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the sumo wrestler" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the dragon’s head and scales"><img class="" src="../assets/ryu-head-detail-watermarked.jpg" width="675" height="900" alt="Detail of the dragon’s head and scales" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of chrysanthemums and waves"><img class="" src="../assets/ryu-kiku-detail-watermarked.jpg" width="675" height="900" alt="Detail of chrysanthemums and waves" loading="lazy" decoding="async" draggable="false"></button></div></figure><figure class="tattoo-work"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Full drawing of Nurikabe and Karakasa"><img class="tattoo-main-image" src="../assets/nurikabe-full-watermarked.jpg" width="808" height="1100" alt="Full drawing of Nurikabe and Karakasa" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Nurikabe &amp; Karakasa</h3><p>A three-eyed Nurikabe meets a Karakasa yōkai reflected in the water.</p></figcaption><div class="tattoo-details tattoo-details--pair" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the umbrella yōkai and reflection"><img class="" src="../assets/nurikabe-karakasa-detail-watermarked.jpg" width="675" height="900" alt="Detail of the umbrella yōkai and reflection" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the face of Nurikabe"><img class="" src="../assets/nurikabe-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the face of Nurikabe" loading="lazy" decoding="async" draggable="false"></button></div></figure><figure class="tattoo-work tattoo-landscape"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Hand-drawn geisha, camellia and oni skull design"><img class="" src="../assets/geisha-tsubaki-dokuro-watermark-strong.jpg" width="1170" height="878" alt="Hand-drawn geisha, camellia and oni skull design" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Geisha, Camellia &amp; Skull</h3><p>A geisha in profile, camellia and oni skull drawn in bold black ink.</p></figcaption></figure></div><p class="tattoo-rights">Portfolio images are for viewing only. Reproduction, tattoo use or redistribution requires permission.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a></div></section>
 <section class="center" id="inquiries" aria-labelledby="consultation-title"><div class="note consultation">
 <h2 id="consultation-title">Have an illustration in mind?</h2>
 <p class="intro">I draw living things and strange things, including yōkai, by hand in sumi ink. I also work with brush lettering. Please get in touch if you have an illustration in mind.</p>
@@ -207,7 +295,7 @@ section.originals-more{min-height:0;justify-content:center;padding:20px max(7vw,
 <dt>Q. Where can I buy original artwork?</dt><dd>Browse available originals on <a href="https://tenten-dou.booth.pm/">BOOTH</a>. Please refer to the individual listings for prices and shipping options.</dd>
 <dt>Q. Do you also tattoo?</dt><dd>No. I create artwork and original designs that you can discuss with your tattoo artist.</dd>
 </dl><p class="signature">Living things and strange things, in ink, drawn by hand.</p></div></section>
-</main><script>
+</main><dialog id="art-dialog" aria-label="Artwork detail"><div class="preview-header"><p id="art-dialog-title"></p><button type="button" class="preview-close" aria-label="Close">×</button></div><figure class="preview-figure"><img id="art-dialog-img" alt=""></figure></dialog><script>
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.25});
 document.querySelectorAll('.work').forEach(e=>io.observe(e));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -238,4 +326,9 @@ document.getElementById('shirtNext').onclick=()=>ss.scrollBy({left:ystep(),behav
 </script><script>
 /* Image-only deterrent; normal text, links and swipe remain available. */
 (function(){function isImage(e){return e.target instanceof HTMLImageElement;}document.addEventListener('contextmenu',function(e){if(isImage(e))e.preventDefault();},true);document.addEventListener('dragstart',function(e){if(isImage(e))e.preventDefault();},true);})();
+</script><script>
+(function(){const d=document.getElementById('art-dialog'),im=document.getElementById('art-dialog-img'),title=document.getElementById('art-dialog-title'),close=d.querySelector('.preview-close');let last=null;
+document.querySelectorAll('.art-preview').forEach(b=>b.addEventListener('click',()=>{const pic=b.querySelector('img');if(!pic||typeof d.showModal!=='function')return;last=b;im.src=pic.currentSrc||pic.src;im.alt=pic.alt;title.textContent=pic.alt;d.showModal();document.documentElement.classList.add('preview-open');close.focus();}));
+close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>{document.documentElement.classList.remove('preview-open');im.removeAttribute('src');if(last)last.focus({preventScroll:true});});
+})();
 </script></body></html>
