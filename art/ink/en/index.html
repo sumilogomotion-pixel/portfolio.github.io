@@ -222,6 +222,45 @@ html.preview-open{overflow:hidden}
 @media(max-width:680px){#tattoo .tattoo-main-image{max-height:340px}.faces-series figure:nth-child(3){margin-top:0}}
 /* Keep detail thumbnails as the scroll items after wrapping them in zoom controls. */
 @media(max-width:680px){.tattoo-details .art-preview{flex:0 0 61%;width:61%;scroll-snap-align:start}.tattoo-details .art-preview img{width:100%;height:auto}}
+
+/* if: the two works read like openings into the same world. */
+section.if-gallery{display:block;min-height:0;padding:clamp(32px,6vh,68px) max(7vw,40px);scroll-margin-top:18px;color:#ebe8de}
+.if-room{max-width:1080px;margin:auto;position:relative;background:#211f1b;background:radial-gradient(ellipse at 53% 37%,#38352e 0,#25221f 48%,#171715 100%);padding:clamp(26px,5vw,70px);box-shadow:0 22px 65px #0003;overflow:hidden}
+.if-room::before{content:"";position:absolute;inset:11px;border:1px solid #e9e4d52b;pointer-events:none}
+.if-head{display:grid;grid-template-columns:1fr 2.4fr;align-items:end;gap:clamp(12px,3vw,38px);margin-bottom:clamp(22px,4vw,48px);position:relative}
+.if-head h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-style:italic;font-size:clamp(60px,9vw,106px);line-height:.9;letter-spacing:-.08em;margin:0 0 8px}
+.if-head .if-kicker{font:11px/1.3 Georgia,serif;letter-spacing:.28em;color:#d3cbb6;margin:0}
+.if-question{font-size:clamp(17px,2.4vw,27px);line-height:1.7;margin:0;max-width:24em;letter-spacing:.06em}
+.if-pair{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(14px,5vw,64px);align-items:start;position:relative}
+.if-pair figure{margin:0;min-width:0}
+.if-pair figure:nth-child(2){margin-top:clamp(42px,8vw,110px)}
+.if-pair .art-preview{background:#131311;box-shadow:0 13px 32px #0006;padding:clamp(4px,1vw,10px);outline:1px solid #bdb4a063;outline-offset:1px}
+.if-pair .art-preview:focus-visible{outline:2px solid #fff;outline-offset:5px}
+.if-pair img{width:100%;height:auto;display:block;object-fit:contain;background:#ece9e2}
+.if-pair .art-preview::before{content:"TENTENDOU";position:absolute;inset:0;display:grid;place-items:center;color:#fff;mix-blend-mode:difference;font:500 clamp(13px,2vw,24px)/1 Georgia,serif;letter-spacing:.16em;opacity:.13;pointer-events:none;transform:rotate(-17deg)}
+#art-dialog .preview-figure{position:relative}
+#art-dialog .preview-figure:has(img[src*="if01-display"],img[src*="img-33.jpg"])::after{content:"TENTENDOU";position:absolute;inset:0;display:grid;place-items:center;color:#fff;mix-blend-mode:difference;font:500 clamp(18px,3vw,36px)/1 Georgia,serif;letter-spacing:.18em;opacity:.13;pointer-events:none;transform:rotate(-17deg)}
+.if-pair figcaption{display:flex;justify-content:space-between;gap:5px 15px;align-items:baseline;flex-wrap:wrap;margin-top:14px;line-height:1.5}
+.if-pair h3{font-size:clamp(22px,3vw,32px);font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;letter-spacing:.11em}
+.if-pair .if-info{font-size:13px;line-height:1.55;color:#ded8c8;margin:0}
+.if-pair .if-purchase{display:inline-flex;min-height:44px;align-items:center;color:#e8dfc8;text-underline-offset:4px;font-size:14px}
+.if-end{font-size:13px;color:#d4cebf;border-top:1px solid #f3e9d339;padding-top:14px;margin:clamp(20px,3vw,36px) 0 0;line-height:1.7}
+@media(max-width:680px){
+ section.if-gallery{padding:30px 14px 36px 28px}
+ .if-room{padding:24px 16px}
+ .if-room::before{inset:6px}
+ .if-head{grid-template-columns:1fr;gap:12px;margin-bottom:23px}
+ .if-head h2{font-size:62px}
+ .if-question{font-size:17px;letter-spacing:0}
+ .if-pair{grid-template-columns:1.12fr .88fr;gap:12px}
+ .if-pair figure:nth-child(2){margin-top:46px}
+ .if-pair .art-preview{padding:3px}
+ .if-pair h3{font-size:21px}
+ .if-pair figcaption{margin-top:10px;display:block}
+ .if-pair .if-info,.if-pair .if-purchase,.if-end{font-size:12px}
+ .if-pair .art-preview::after{width:23px;height:23px}
+}
+
 </style>
 <link rel="canonical" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/en/">
 <link rel="alternate" hreflang="ja" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
@@ -233,7 +272,7 @@ html.preview-open{overflow:hidden}
 <img class="layer" id="near" src="../assets/img-03.webp" alt="">
 <div class="mist" id="mist1"></div><div class="mist" id="mist2"></div>
 </div><div id="thread"></div><div id="bug">⌁</div>
-<nav class="language" aria-label="Portfolio links"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="#inquiries">Illustration inquiries</a><a href="#tattoo">Tattoo designs</a><a href="#faces">Faces</a></nav>
+<nav class="language" aria-label="Portfolio links"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="#inquiries">Illustration inquiries</a><a href="#tattoo">Tattoo designs</a><a href="#faces">Faces</a><a href="#if-series">if</a></nav>
 <main>
 <section class="hero" id="top"><h1 class="sign">TENTENDOU</h1><div class="lead"><p>I draw living things and strange things by hand, in sumi ink and brush lettering.</p><p><a class="walk" href="#works">↓ Walk into the ink mist</a></p></div></section>
 <section class="compact-gallery" id="works" aria-labelledby="works-title"><div class="compact-gallery-inner"><div class="compact-gallery-head"><h2 id="works-title">Original artworks</h2><p>Tap a work to enlarge</p></div><div class="staggered-works"><figure class="work tape" style="--r:-1.6deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Gateway from another world"><img src="../assets/img-04.jpg" alt="Gateway from another world"></button><p>A doorway to the other side.</p><p style="font-size:16px;letter-spacing:.12em">SOLD</p></figure>
@@ -273,7 +312,9 @@ html.preview-open{overflow:hidden}
 <figure style="--r:-1.4deg"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: It Wasn’t a Dream"><img src="../assets/img-32.jpg" alt="It Wasn’t a Dream"></button><figcaption><div class="name">It Wasn’t a Dream</div><div class="line">I wish I’d taken better care of it.</div></figcaption></figure>
 </div>
 <div class="swipe-nav"><button type="button" id="shirtPrev" aria-label="Previous shirt">←</button><button type="button" id="shirtNext" aria-label="Next shirt">→</button></div></section>
-<section class="compact-window"><figure class="window-wrap"><div class="window"><div class="pane"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: if 02, original artwork"><img id="if02img" src="../assets/img-33.jpg" alt="if 02, original artwork"></button></div><div class="glass"></div></div><div class="sill"></div><figcaption><div class="wname">if 02</div>A window onto the future you didn’t choose.<div style="font-size:16px;letter-spacing:.12em;margin-top:12px">¥30,000 · Original<br><a href="https://booth.pm/en/items/9218173">View on BOOTH →</a></div></figcaption></figure></section>
+<section class="if-gallery" id="if-series" aria-labelledby="if-title"><div class="if-room"><header class="if-head"><div><h2 id="if-title">if</h2><p class="if-kicker">SERIES / 01 — 02</p></div><p class="if-question">If another version of me existed on the path I never took,<br>might she too envy the life I have now?</p></header><div class="if-pair">
+<figure id="work-if01"><button class="art-preview" type="button" aria-haspopup="dialog" aria-label="Enlarge artwork: if 01"><img src="../assets/if01-display.webp" width="1480" height="1048" loading="lazy" alt="if 01, mysterious creatures connected through flowing ink lines"></button><figcaption><h3>if 01</h3><p class="if-info">Ink · 2026</p></figcaption></figure>
+<figure id="work-if02"><button class="art-preview" type="button" aria-haspopup="dialog" aria-label="Enlarge artwork: if 02"><img src="../assets/img-33.jpg" width="900" height="1200" loading="lazy" alt="if 02, a face and flowing ink lines"></button><figcaption><h3>if 02</h3><p class="if-info">¥30,000 · Original</p><a class="if-purchase" href="https://booth.pm/en/items/9218173">View on BOOTH →</a></figcaption></figure></div><p class="if-end">What if, drawn in ink. Tap to look closer.</p></div></section>
 
 <section id="tattoo" aria-labelledby="tattoo-title"><div class="tattoo-shell"><h2 class="tattoo-title" id="tattoo-title">Hand-drawn Japanese Tattoo & Irezumi Designs</h2><p class="tattoo-intro">Every design is original artwork drawn by hand on paper, using ink and coloured pencils. The close-up photographs reveal real ink lines and pencil textures. I create custom designs for tattoo artists and clients; tattooing is not offered.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a><div class="tattoo-grid"><figure class="tattoo-work"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Full drawing of a dragon and sumo wrestler"><img class="tattoo-main-image" src="../assets/ryu-rikishi-full-watermarked.jpg" width="820" height="1182" alt="Full drawing of a dragon and sumo wrestler" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Dragon &amp; Sumo Wrestler</h3><p>A large back-piece concept featuring a sumo wrestler and dragon, with waves and chrysanthemums.</p></figcaption><div class="tattoo-details" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the sumo wrestler"><img class="" src="../assets/rikishi-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the sumo wrestler" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the dragon’s head and scales"><img class="" src="../assets/ryu-head-detail-watermarked.jpg" width="675" height="900" alt="Detail of the dragon’s head and scales" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of chrysanthemums and waves"><img class="" src="../assets/ryu-kiku-detail-watermarked.jpg" width="675" height="900" alt="Detail of chrysanthemums and waves" loading="lazy" decoding="async" draggable="false"></button></div></figure><figure class="tattoo-work"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Full drawing of Nurikabe and Karakasa"><img class="tattoo-main-image" src="../assets/nurikabe-full-watermarked.jpg" width="808" height="1100" alt="Full drawing of Nurikabe and Karakasa" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Nurikabe &amp; Karakasa</h3><p>A three-eyed Nurikabe meets a Karakasa yōkai reflected in the water.</p></figcaption><div class="tattoo-details tattoo-details--pair" tabindex="0" role="group" aria-label="Artwork details (scroll horizontally on small screens)"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the umbrella yōkai and reflection"><img class="" src="../assets/nurikabe-karakasa-detail-watermarked.jpg" width="675" height="900" alt="Detail of the umbrella yōkai and reflection" loading="lazy" decoding="async" draggable="false"></button><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Detail of the face of Nurikabe"><img class="" src="../assets/nurikabe-face-detail-watermarked.jpg" width="675" height="900" alt="Detail of the face of Nurikabe" loading="lazy" decoding="async" draggable="false"></button></div></figure><figure class="tattoo-work tattoo-landscape"><button type="button" class="art-preview" aria-haspopup="dialog" aria-label="Enlarge artwork: Hand-drawn geisha, camellia and oni skull design"><img class="" src="../assets/geisha-tsubaki-dokuro-watermark-strong.jpg" width="1170" height="878" alt="Hand-drawn geisha, camellia and oni skull design" loading="lazy" decoding="async" draggable="false"></button><figcaption><h3>Geisha, Camellia &amp; Skull</h3><p>A geisha in profile, camellia and oni skull drawn in bold black ink.</p></figcaption></figure></div><p class="tattoo-rights">Portfolio images are for viewing only. Reproduction, tattoo use or redistribution requires permission.</p><a class="tattoo-link" href="#inquiries">Enquire about a custom tattoo design →</a></div></section>
 <section class="center" id="inquiries" aria-labelledby="consultation-title"><div class="note consultation">
@@ -311,7 +352,7 @@ addEventListener('scroll',setTarget,{passive:true});addEventListener('resize',se
  near.style.transform=`translate(${-p*370+w*22}px,${-p*78+w2*10}px) scale(${1.06+p*0.04}) rotate(${w*0.35}deg)`;
  mist1.style.transform=`translateX(${p*260+w2*36}px)`;
  mist2.style.transform=`translateX(${-p*340+w*44}px)`;
- const im=document.getElementById('if02img');if(im)im.style.transform=`translateY(${(p-0.72)*14}px)`;
+
  requestAnimationFrame(drift)})(0);
 const ys=document.getElementById('yokaiSwipe');
 function showFeaturedWork(){
@@ -319,7 +360,7 @@ function showFeaturedWork(){
 }
 addEventListener('load',showFeaturedWork);
 addEventListener('hashchange',showFeaturedWork);
-const ystep=()=>Math.min(486,innerWidth*.8+26);
+const ystep=()=>ys.querySelector('figure').getBoundingClientRect().width+20;
 document.getElementById('yokaiPrev').onclick=()=>ys.scrollBy({left:-ystep(),behavior:'smooth'});
 document.getElementById('yokaiNext').onclick=()=>ys.scrollBy({left:ystep(),behavior:'smooth'});
 const ss=document.getElementById('shirtSwipe');
