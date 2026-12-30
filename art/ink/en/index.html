@@ -117,6 +117,18 @@ img{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;u
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.walk{animation:none}}
 
 @media(max-width:680px){.language{left:10vw;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}}
+
+/* Compact links for originals whose gallery is hosted at the shop. */
+section.originals-more{min-height:0;justify-content:center;padding:20px max(7vw,42px) 42px;scroll-margin-top:20px}
+.originals-more-inner{width:min(720px,100%);padding:clamp(16px,3vw,26px);background:#f7f5eeef;border-top:1px solid #b7b1a6;box-shadow:0 12px 32px #0001}
+.originals-more h2{font-size:clamp(20px,2.8vw,26px);font-weight:400;line-height:1.4;margin:0 0 8px}
+.originals-more ul{list-style:none;margin:0;padding:0}
+.originals-more li+li{border-top:1px solid #cdc7ba}
+.originals-more a{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;color:inherit;text-decoration:none;line-height:1.4}
+.originals-more a:hover,.originals-more a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.originals-more .sale-name{font-size:clamp(16px,1.8vw,20px)}
+.originals-more .sale-meta{font-size:13px;color:#524f48;text-align:right;flex-shrink:0}
+@media(max-width:680px){section.originals-more{padding:12px 14px 34px 28px}.originals-more-inner{padding:16px}.originals-more a{gap:8px}.originals-more .sale-meta{font-size:12px}}
 </style>
 <link rel="canonical" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/en/">
 <link rel="alternate" hreflang="ja" href="https://sumilogomotion-pixel.github.io/portfolio.github.io/art/ink/">
@@ -132,11 +144,11 @@ img{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;u
 <main>
 <section class="hero" id="top"><h1 class="sign">TENTENDOU</h1><div class="lead"><p>I draw living things and strange things by hand, in sumi ink and brush lettering.</p><p><a class="walk" href="#works">↓ Walk into the ink mist</a></p></div></section>
 <section id="works"><figure class="work tape" style="--r:-1.6deg"><img src="../assets/img-04.jpg" alt="Gateway from another world"><p>A doorway to the other side.</p><p style="font-size:16px;letter-spacing:.12em">SOLD</p></figure></section>
-<section class="right"><figure class="work" style="--r:1.4deg"><img src="../assets/img-05.jpg" alt="Original artwork on canvas"><p>What makes me create? A struggle and a prayer.</p></figure></section>
+<section class="right"><figure class="work" style="--r:1.4deg"><a href="https://tentendou.official.ec/items/168160132" aria-label="View the original canvas artwork"><img src="../assets/img-05.jpg" alt="Original artwork on canvas"></a><p>What makes me create? A struggle and a prayer.</p><p style="font-size:16px;letter-spacing:.12em">Quiet Stir · ¥52,000 · Original<br><a href="https://tentendou.official.ec/items/168160132">View on BASE →</a></p></figure></section>
 <section class="right"><figure class="work" style="--r:-1.1deg;width:min(700px,100%)"><a href="https://booth.pm/en/items/9497063"><img src="../assets/img-06.jpg" alt="Revive, original artwork on canvas"></a><p>Revive<br>In the swirl, the Baku devours bad dreams.</p><p style="font-size:16px;letter-spacing:.12em">¥52,000 · Original<br><a href="https://booth.pm/en/items/9497063">View on BOOTH →</a></p></figure></section>
 <section class="center"><figure class="work tape" style="--r:-.8deg;width:min(720px,100%)"><a href="https://booth.pm/en/items/9526241" aria-label="View the original artwork"><img src="../assets/img-07.jpg" alt="It Wasn’t a Dream"></a><p>It wasn’t a dream.<br>I’d been looking for it all along.</p><p style="font-size:16px;letter-spacing:.12em">Where Sound Dwells · ¥15,000 · Original<br><a href="https://booth.pm/en/items/9526241">View on BOOTH →</a></p></figure></section>
-<section class="center"><figure class="work" style="--r:-.4deg;width:min(760px,100%)"><a href="https://tentendou.official.ec/items/86578542" aria-label="View the original artwork"><img src="../assets/img-08.jpg" alt="Celestial Dragon"></a><p>Before you cross the bridge, it crosses the sky.</p><p style="font-size:16px;letter-spacing:.12em">Celestial Dragon · ¥27,000 · Original<br><a href="https://tentendou.official.ec/items/86578542">View on BASE →</a></p></figure></section>
-<section><figure class="work" style="--r:1.2deg"><img src="../assets/img-09.jpg" alt="Dreaming"><p>Somewhere in the dream, I hear a river.</p><p style="font-size:16px;letter-spacing:.12em">¥15,000 · Original<br><a href="https://booth.pm/en/items/9218191">View on BOOTH →</a></p></figure></section>
+<section class="originals-more" id="originals-more" aria-labelledby="more-originals-title"><div class="originals-more-inner"><h2 id="more-originals-title">More original artworks</h2><ul><li><a href="https://tentendou.official.ec/items/86578542"><span class="sale-name">Celestial Dragon</span><span class="sale-meta">¥27,000 · BASE →</span></a></li><li><a href="https://booth.pm/en/items/9218191"><span class="sale-name">Dreaming</span><span class="sale-meta">¥15,000 · BOOTH →</span></a></li></ul></div></section>
+
 <section class="swipe-sec"><div class="swipe-head"><h2>30-minute drawings<br>Yōkai</h2><p>← Swipe →</p></div>
 <div class="swipe" id="yokaiSwipe">
 <figure style="--r:-1.4deg"><img src="../assets/img-10.jpg" alt="Nekomata — two-tailed cat"><figcaption><div class="name">Nekomata — two-tailed cat</div><div class="line">The night its tail splits in two.</div></figcaption></figure>
